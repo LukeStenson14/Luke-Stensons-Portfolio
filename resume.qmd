@@ -1,89 +1,118 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Luke Stenson's Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+
+# Luke Stenson
+
+Accounting student with a Data Science minor interested in accounting, finance, bookkeeping, and data analysis.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:lukestenson@byui.edu">lukestenson@byui.edu</a>
+| 281.736.4704
+| <a href="https://www.linkedin.com/in/luke-stenson-0495ab333/">LinkedIn</a>
 </div>
-
 
 ## Currently
 
-Standing on the shoulders of giants
+Junior at Brigham Young University-Idaho pursuing a Bachelor's degree in Accounting with a minor in Data Science.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Financial accounting, journal entries, financial statements, bank reconciliations, Excel VBA, Power BI, SQL, Python, and data analysis.
 
+### Career interests
 
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Accounting, bookkeeping, accounts payable, financial analysis, tax, data analytics, and using technology to improve accounting processes.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`September 2024 - Present`
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+__Brigham Young University-Idaho__, Rexburg, ID
 
-- Sizar
+- Bachelor's Degree in Accounting with a minor in Data Science
+- Junior with a 3.76 GPA
+- Earned the BYU-Idaho Thomas E. Ricks Scholarship and BYU-Idaho Academic Scholarship
+- Participated in the Student Accounting Society for three years
 
-`1667 - death`
-__Trinity College, Cambridge__
+## Technical Skills
 
-- Fellow
+- Excel and Excel VBA
+- Power BI
+- SQL and database management
+- Python
+- Financial accounting
+- Journal entries
+- Financial statements
+- Bank reconciliations
+- Data analysis
 
+## Work Experience
 
+`December 2025 - August 2026`
 
-## Awards
+__Academic Advisor__, Brigham Young University-Idaho, Rexburg, ID
 
-`2012`
-President, *Royal Society*, London, UK
+- Guided students with academic planning, degree progress, and course selection while maintaining detailed records
+- Interpreted university policies and communicated clearly with students while following federal regulations
+- Worked approximately 30 hours per week
 
-Associate, *French Academy of Science*, Paris, France
+`December 2025 - August 2026`
 
+__Accounting Tutor__, Brigham Young University-Pathway Worldwide, Rexburg, ID
 
+- Tutored students online in private and group settings on financial accounting concepts, journal entries, financial statements, and accounting calculations
+- Simplified complex accounting problems and coached students through step-by-step solutions
+- Worked approximately 10 hours per week
 
-## Publications
+`May 2025 - August 2025`
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+__Overnight Remodel Associate__, Walmart, Houston, TX
 
-### Journals
+- Cooperated with team members while working with minimal supervision in an overnight environment
+- Used problem-solving skills while completing remodeling and construction-related tasks
+- Gained hands-on experience with handheld tools and power tools
+- Earned scissor lift certification
+- Worked approximately 40 hours per week
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+## Volunteer Experience
 
-`1669`
-Lectiones opticæ.
+`June 2022 - May 2024`
 
-etc. etc. etc.
+__Full-Time Volunteer Representative, Proselyting Missionary__, The Church of Jesus Christ of Latter-day Saints, Cordoba, Argentina
 
-### Patents
+- Became fluent in Spanish
+- Served as a financial secretary for six months
+- Completed journal entries, bank reconciliations, and monthly payments
+- Held multiple leadership positions
+- Led groups of six to eight missionaries and larger groups of twelve to twenty missionaries
+- Trained new missionaries
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+## Personal Projects
 
+__TaxLens__  
+[https://www.taxlens.site/](https://www.taxlens.site/)
 
-## Occupation
+Plain-English tax insights powered by artificial intelligence.
 
-`1600`
-__Royal Mint__, London
+__Fantasy Labs__  
+[https://www.fantasylabs.website/](https://www.fantasylabs.website/)
 
-- Warden
-- Minted coins
+A full-stack fantasy sports analytics platform covering the NFL, NBA, and MLB.
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+## Leadership and Awards
 
+- Earned academic all-district Varsity Football honors for two years
+- Graduated high school in the top 10% of the class
+- Graduated with Cum Laude honors
+- Volunteered in the National Honor Society for three years
+- Participated in Math Honor Society for two years
+- Earned the Eagle Scout Award
 
+## Interests
 
-<!-- ### Footer
-
-Last updated: May 2013 -->
+- Amateur retail investor
+- NFL, MLB, NBA, college football, and European soccer
+- Accounting technology and data analytics
+- Tax and financial analysis
